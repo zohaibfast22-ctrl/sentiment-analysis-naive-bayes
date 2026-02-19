@@ -1,4 +1,4 @@
-# Sentiment Analysis with Naive Bayes (From Scratch)
+#DataSet Sentiment104 Analysis with Naive Bayes (sentence classification)
 
 This project is part of my Week 1 learning journey in Generative AI. 
 I implemented a probabilistic classifier to analyze the Sentiment140 dataset.
